@@ -45,3 +45,95 @@ collections:
       - { label: "Passage", name: "passage", widget: "string" }
       - { label: "Burmese Content", name: "body_my", widget: "markdown" }
       - { label: "English Content", name: "body_en", widget: "markdown" }
+
+  - name: "2027-theme"
+    label: "2027 Theme"
+    format: "json"
+    files:
+      - name: "annual-theme"
+        label: "Annual Theme Content"
+        file: "content/2027-theme.json"
+        fields:
+          - label: "Introduction"
+            name: "intro"
+            widget: "object"
+            fields:
+              - { label: "English", name: "en", widget: "text" }
+              - { label: "Myanmar", name: "my", widget: "text" }
+          - label: "Vision"
+            name: "vision"
+            widget: "object"
+            fields:
+              - { label: "English", name: "en", widget: "text" }
+              - { label: "Myanmar", name: "my", widget: "text" }
+          - label: "Mission"
+            name: "mission"
+            widget: "object"
+            fields:
+              - { label: "English", name: "en", widget: "text" }
+              - { label: "Myanmar", name: "my", widget: "text" }
+          - label: "Strategic Goals (4)"
+            name: "goals"
+            widget: "list"
+            min: 4
+            max: 4
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            fields:
+              - label: "Goal Title"
+                name: "title"
+                widget: "object"
+                fields:
+                  - { label: "English", name: "en", widget: "string" }
+                  - { label: "Myanmar", name: "my", widget: "string" }
+              - label: "Goal Description"
+                name: "body"
+                widget: "object"
+                fields:
+                  - { label: "English", name: "en", widget: "text" }
+                  - { label: "Myanmar", name: "my", widget: "text" }
+          - label: "Quarterly Ministry Focus (4)"
+            name: "quarterly_focus"
+            widget: "list"
+            min: 4
+            max: 4
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            fields:
+              - label: "Quarter"
+                name: "period"
+                widget: "object"
+                fields:
+                  - { label: "English", name: "en", widget: "string" }
+                  - { label: "Myanmar", name: "my", widget: "string" }
+              - label: "Focus Title"
+                name: "title"
+                widget: "object"
+                fields:
+                  - { label: "English", name: "en", widget: "string" }
+                  - { label: "Myanmar", name: "my", widget: "string" }
+              - label: "Focus Description"
+                name: "body"
+                widget: "object"
+                fields:
+                  - { label: "English", name: "en", widget: "text" }
+                  - { label: "Myanmar", name: "my", widget: "text" }
+          - label: "Guiding Principles"
+            name: "guiding_principles"
+            widget: "list"
+            min: 6
+            max: 6
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            fields:
+              - { label: "English", name: "en", widget: "text" }
+              - { label: "Myanmar", name: "my", widget: "text" }
+          - label: "Annual Declaration"
+            name: "annual_declaration"
+            widget: "object"
+            fields:
+              - { label: "English", name: "en", widget: "text" }
+              - { label: "Myanmar", name: "my", widget: "text" }

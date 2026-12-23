@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12345a">
+  <meta name="description" content="New Thing Makers Ministry 2027 theme, vision, mission, ministry goals and annual focus.">
+  <title>2027 Theme | New Thing Makers Ministry</title>
+  <style>
+    :root{--blue:#12345a;--blue2:#1d4e89;--gold:#d7b66d;--paper:#f7f8f6;--ink:#1f2937;--muted:#667085;--line:#e5e7eb;--soft:#eff4f8}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:76px}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Noto Serif Myanmar","Myanmar Text",serif;line-height:1.75}
+    a{color:inherit}
+    .topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:12px max(18px,calc((100% - 1080px)/2));background:#fff;border-bottom:1px solid var(--line)}
+    .brand{color:var(--blue);font-family:Arial,sans-serif;font-weight:700;letter-spacing:.04em;text-decoration:none}
+    .nav-actions{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}
+    .nav-link,.lang-button{display:inline-block;border:1px solid #cbd5cf;border-radius:999px;padding:7px 13px;background:#fff;color:var(--blue);font:700 .9rem Arial,sans-serif;text-decoration:none;cursor:pointer}
+    .nav-link:hover,.nav-link:focus,.lang-button:hover,.lang-button:focus{background:var(--soft)}
+    .lang-button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+    .hero{padding:clamp(46px,8vw,84px) 18px;text-align:center;color:#fff;background:linear-gradient(135deg,#12345a,#1d4e89);border-bottom:5px solid var(--gold)}
+    .hero-inner{max-width:900px;margin:auto}
+    .eyebrow{margin:0 0 10px;color:var(--gold);font:700 .8rem Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+    h1{margin:0;color:#fff;font-size:clamp(2rem,5vw,3.5rem);line-height:1.2;text-wrap:balance}
+    .theme-my{margin:14px auto 0;font-size:clamp(1.2rem,3.2vw,1.8rem);font-weight:700;line-height:1.55}
+    .scripture{display:inline-block;margin:22px 0 0;padding:9px 17px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(255,255,255,.1);font-weight:700}
+    main{max-width:1080px;margin:0 auto;padding:36px 18px 54px}
+    .intro{text-align:center;max-width:800px;margin:0 auto 28px;color:#45534d}
+    .section{margin:20px 0 28px;padding:clamp(20px,4vw,34px);background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 26px #20372d08}
+    h2{margin:0 0 15px;color:var(--blue);font-size:clamp(1.35rem,3vw,1.8rem);line-height:1.35}
+    h3{margin:0 0 8px;color:var(--blue2);font-size:1.12rem;line-height:1.4}
+    p{margin:0 0 10px}
+    .section p:last-child,.card p:last-child{margin-bottom:0}
+    .two-col,.goal-grid,.quarter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .card{height:100%;padding:20px;background:#fff;border:1px solid var(--line);border-radius:14px}
+    .vision-mission .card{background:#f8faf9}
+    .number{display:inline-grid;place-items:center;width:34px;height:34px;margin-bottom:10px;border-radius:50%;background:var(--blue);color:#fff;font:700 .95rem Arial,sans-serif}
+    .quarter{border-top:4px solid var(--gold)}
+    .quarter-label{margin-bottom:6px;color:var(--blue2);font:700 .78rem Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+    .principles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;margin:0;padding:0;list-style:none}
+    .principles li{position:relative;padding:12px 14px 12px 38px;border-radius:10px;background:var(--soft)}
+    .principles li:before{position:absolute;left:14px;top:10px;content:"✦";color:#a17a28}
+    .declaration{padding:clamp(24px,5vw,42px);background:linear-gradient(135deg,var(--blue),#102c27);border:0;border-bottom:4px solid var(--gold);color:#fff;text-align:center}
+    .declaration h2{color:#fff}
+    .declaration-copy{max-width:800px;margin:0 auto;font-size:clamp(1.08rem,2.3vw,1.3rem);font-weight:700}
+    .footer{text-align:center;padding:23px 16px;background:#102c27;color:#dce6df;border-top:4px solid var(--gold)}
+    .footer p{margin:0}
+    @media(max-width:650px){.topbar{justify-content:center;padding:11px 12px}.brand{width:100%;text-align:center}.nav-actions{width:100%}.two-col,.goal-grid,.quarter-grid,.principles{grid-template-columns:1fr}.section{margin:16px 0 22px;padding:20px}.hero{padding:46px 16px}.scripture{border-radius:14px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <nav class="topbar" aria-label="Main navigation">
+    <a class="brand" href="index.html">New Thing Makers Ministry</a>
+    <div class="nav-actions">
+      <a class="nav-link" href="index.html" data-en="← Home" data-my="← ပင်မစာမျက်နှာ">← Home</a>
+      <button class="lang-button" id="englishBtn" type="button" aria-pressed="true">English</button>
+      <button class="lang-button" id="myanmarBtn" type="button" aria-pressed="false">မြန်မာ</button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow" data-en="New Thing Makers Ministry · 2027 Annual Theme" data-my="New Thing Makers Ministry · ၂၀၂၇ ခုနှစ် နှစ်ပတ်လည်ဆောင်ပုဒ်">New Thing Makers Ministry · 2027 Annual Theme</p>
+      <h1>ADVANCING IN GOD'S PURPOSE</h1>
+      <p class="theme-my">ဘုရားသခင်၏ ရည်ရွယ်ချက်တော်ထဲ၌ ရှေ့သို့ချီတက်ခြင်း</p>
+      <p class="scripture"><span data-en="Theme Scripture" data-my="အဓိကကျမ်းချက်">Theme Scripture</span>: Philippians 3:13–14</p>
+    </div>
+  </header>
+
+  <main>
+    <p class="intro" data-theme-key="intro" data-en="A year to keep our eyes on Christ, faithfully take the next step, and serve together in the purpose God has given us." data-my="ခရစ်တော်ကို မျက်မှောက်ပြုလျက်၊ ယုံကြည်စွာ နောက်တစ်လှမ်းကို လှမ်းကာ ဘုရားသခင်ပေးအပ်တော်မူသော ရည်ရွယ်ချက်တော်၌ အတူတကွ အမှုတော်ဆောင်ရွက်မည့်နှစ် ဖြစ်ပါသည်။">A year to keep our eyes on Christ, faithfully take the next step, and serve together in the purpose God has given us.</p>
+
+    <section class="section vision-mission" aria-labelledby="visionMissionHeading">
+      <h2 id="visionMissionHeading" data-en="Vision & Mission" data-my="မျှော်မှန်းချက်နှင့် လုပ်ငန်းတာဝန်">Vision &amp; Mission</h2>
+      <div class="two-col">
+        <article class="card">
+          <h3 data-en="Vision" data-my="မျှော်မှန်းချက်">Vision</h3>
+          <p data-theme-key="vision" data-en="To see people growing in Christ and advancing together in God's purpose—making disciples, serving their communities, and expanding His Kingdom." data-my="လူများသည် ခရစ်တော်၌ ကြီးထွားကာ ဘုရားသခင်၏ ရည်ရွယ်ချက်တော်၌ အတူတကွ ရှေ့သို့ချီတက်ပြီး တပည့်တော်များပြုစုခြင်း၊ မိမိတို့အသိုင်းအဝိုင်းကို အမှုတော်ဆောင်ခြင်းနှင့် ကိုယ်တော်၏နိုင်ငံတော်ကို ချဲ့ထွင်ခြင်း၌ အသက်ရှင်စေရန်။">To see people growing in Christ and advancing together in God's purpose—making disciples, serving their communities, and expanding His Kingdom.</p>
+        </article>
+        <article class="card">
+          <h3 data-en="Mission" data-my="လုပ်ငန်းတာဝန်">Mission</h3>
+          <p data-theme-key="mission" data-en="To help people know and follow Jesus through Scripture-centered teaching, prayer, discipleship, leadership development, and compassionate service." data-my="သမ္မာကျမ်းစာအခြေပြု သွန်သင်ခြင်း၊ ဆုတောင်းခြင်း၊ တပည့်တော်ပြုစုခြင်း၊ ခေါင်းဆောင်မှုဖွံ့ဖြိုးစေခြင်းနှင့် ကရုဏာဖြင့် အမှုတော်ဆောင်ခြင်းတို့မှတစ်ဆင့် လူများအား ယေရှုကို သိကျွမ်း၍ လိုက်လျှောက်နိုင်ရန် ကူညီပေးရန်။">To help people know and follow Jesus through Scripture-centered teaching, prayer, discipleship, leadership development, and compassionate service.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="goalsHeading">
+      <h2 id="goalsHeading" data-en="Four Strategic Goals" data-my="မဟာဗျူဟာမြောက် ရည်မှန်းချက်လေးရပ်">Four Strategic Goals</h2>
+      <div class="goal-grid">
+        <article class="card" data-theme-list="goals" data-theme-index="0"><span class="number">1</span><h3 data-theme-part="title" data-en="Grow Deeper in God's Word" data-my="ဘုရားသခင်၏ နှုတ်ကပတ်တော်၌ ပိုမိုနက်ရှိုင်းစွာ ကြီးထွားရန်">Grow Deeper in God's Word</h3><p data-theme-part="body" data-en="Build steady habits of Scripture reading, prayer, worship, and obedience in everyday life." data-my="နေ့စဉ်အသက်တာ၌ ကျမ်းစာဖတ်ရှုခြင်း၊ ဆုတောင်းခြင်း၊ ဝတ်ပြုကိုးကွယ်ခြင်းနှင့် နာခံခြင်းတို့ကို တည်မြဲစွာ ကျင့်သုံးရန်။">Build steady habits of Scripture reading, prayer, worship, and obedience in everyday life.</p></article>
+        <article class="card" data-theme-list="goals" data-theme-index="1"><span class="number">2</span><h3 data-theme-part="title" data-en="Make and Equip Disciples" data-my="တပည့်တော်များကို ပြုစု၍ ပြင်ဆင်ပေးရန်">Make and Equip Disciples</h3><p data-theme-part="body" data-en="Form Christlike disciples and equip emerging leaders to serve faithfully and help others grow." data-my="ခရစ်တော်၏စိတ်သဘောနှင့် ပြည့်စုံသော တပည့်တော်များကို ပုံသွင်းကာ သစ္စာရှိစွာ အမှုတော်ဆောင်ပြီး အခြားသူများကို ကြီးထွားစေမည့် ခေါင်းဆောင်သစ်များကို ပြင်ဆင်ပေးရန်။">Form Christlike disciples and equip emerging leaders to serve faithfully and help others grow.</p></article>
+        <article class="card" data-theme-list="goals" data-theme-index="2"><span class="number">3</span><h3 data-theme-part="title" data-en="Serve People with Christ's Love" data-my="ခရစ်တော်၏မေတ္တာဖြင့် လူများကို အမှုတော်ဆောင်ရန်">Serve People with Christ's Love</h3><p data-theme-part="body" data-en="Strengthen families and communities through practical care, prayer, encouragement, and meaningful service." data-my="လက်တွေ့ကူညီစောင့်ရှောက်ခြင်း၊ ဆုတောင်းပေးခြင်း၊ အားပေးခြင်းနှင့် အဓိပ္ပာယ်ရှိသော အမှုတော်ဆောင်ခြင်းဖြင့် မိသားစုများနှင့် အသိုင်းအဝိုင်းများကို ခွန်အားပေးရန်။">Strengthen families and communities through practical care, prayer, encouragement, and meaningful service.</p></article>
+        <article class="card" data-theme-list="goals" data-theme-index="3"><span class="number">4</span><h3 data-theme-part="title" data-en="Share the Gospel and Multiply Ministry" data-my="ဧဝံဂေလိတရားကို ဝေမျှ၍ အမှုတော်ကို တိုးပွားစေရန်">Share the Gospel and Multiply Ministry</h3><p data-theme-part="body" data-en="Share the hope of Jesus and develop people and ministry teams who can serve and disciple others." data-my="ယေရှု၌ရှိသော မျှော်လင့်ခြင်းကို ဝေမျှကာ အခြားသူများကို အမှုတော်ဆောင်ပြီး တပည့်တော်ပြုစုနိုင်သော လူများနှင့် အမှုတော်အဖွဲ့များကို ဖွံ့ဖြိုးစေရန်။">Share the hope of Jesus and develop people and ministry teams who can serve and disciple others.</p></article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="quarterHeading">
+      <h2 id="quarterHeading" data-en="Quarterly Ministry Focus" data-my="သုံးလပတ်အလိုက် အမှုတော်ဦးစားပေးချက်">Quarterly Ministry Focus</h2>
+      <div class="quarter-grid">
+        <article class="card quarter" data-theme-list="quarterly_focus" data-theme-index="0"><p class="quarter-label" data-theme-part="period" data-en="January – March" data-my="ဇန်နဝါရီ – မတ်">January – March</p><h3 data-theme-part="title" data-en="Seek & Align" data-my="ရှာဖွေ၍ ညှိနှိုင်းခြင်း">Seek &amp; Align</h3><p data-theme-part="body" data-en="Begin with prayer and Scripture; seek God's direction and align our hearts and plans with Him." data-my="ဆုတောင်းခြင်းနှင့် သမ္မာကျမ်းစာဖြင့် စတင်ကာ ဘုရားသခင်၏ လမ်းညွှန်မှုကို ရှာဖွေပြီး မိမိတို့၏စိတ်နှလုံးနှင့် အစီအစဉ်များကို ကိုယ်တော်နှင့် ညှိနှိုင်းပါ။">Begin with prayer and Scripture; seek God's direction and align our hearts and plans with Him.</p></article>
+        <article class="card quarter" data-theme-list="quarterly_focus" data-theme-index="1"><p class="quarter-label" data-theme-part="period" data-en="April – June" data-my="ဧပြီ – ဇွန်">April – June</p><h3 data-theme-part="title" data-en="Grow & Equip" data-my="ကြီးထွား၍ ပြင်ဆင်ခြင်း">Grow &amp; Equip</h3><p data-theme-part="body" data-en="Strengthen discipleship, develop gifts and leadership, and prepare people for faithful service." data-my="တပည့်တော်ပြုစုခြင်းကို ခိုင်မာစေကာ ဆုကျေးဇူးများနှင့် ခေါင်းဆောင်မှုကို ဖွံ့ဖြိုးစေပြီး သစ္စာရှိစွာ အမှုတော်ဆောင်ရန် လူများကို ပြင်ဆင်ပါ။">Strengthen discipleship, develop gifts and leadership, and prepare people for faithful service.</p></article>
+        <article class="card quarter" data-theme-list="quarterly_focus" data-theme-index="2"><p class="quarter-label" data-theme-part="period" data-en="July – September" data-my="ဇူလိုင် – စက်တင်ဘာ">July – September</p><h3 data-theme-part="title" data-en="Serve & Advance" data-my="အမှုတော်ဆောင်၍ ရှေ့သို့ချီတက်ခြင်း">Serve &amp; Advance</h3><p data-theme-part="body" data-en="Put faith into action through outreach, compassionate service, and sharing the Gospel." data-my="ပြင်ပသို့ ရောက်ရှိအမှုတော်ဆောင်ခြင်း၊ ကရုဏာဖြင့် ကူညီခြင်းနှင့် ဧဝံဂေလိတရားဝေမျှခြင်းတို့ဖြင့် ယုံကြည်ခြင်းကို လက်တွေ့ဖော်ပြပါ။">Put faith into action through outreach, compassionate service, and sharing the Gospel.</p></article>
+        <article class="card quarter" data-theme-list="quarterly_focus" data-theme-index="3"><p class="quarter-label" data-theme-part="period" data-en="October – December" data-my="အောက်တိုဘာ – ဒီဇင်ဘာ">October – December</p><h3 data-theme-part="title" data-en="Give Thanks & Multiply" data-my="ကျေးဇူးတော်ချီးမွမ်း၍ တိုးပွားစေခြင်း">Give Thanks &amp; Multiply</h3><p data-theme-part="body" data-en="Give thanks for God's faithfulness, reflect on what we have learned, and prepare people and plans for the next season." data-my="ဘုရားသခင်၏ သစ္စာတော်အတွက် ကျေးဇူးတော်ချီးမွမ်းကာ သင်ယူခဲ့သမျှကို ပြန်လည်ဆင်ခြင်ပြီး နောက်လာမည့်ကာလအတွက် လူများနှင့် အစီအစဉ်များကို ပြင်ဆင်ပါ။">Give thanks for God's faithfulness, reflect on what we have learned, and prepare people and plans for the next season.</p></article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="principlesHeading">
+      <h2 id="principlesHeading" data-en="Guiding Principles" data-my="လမ်းညွှန်မူများ">Guiding Principles</h2>
+      <ul class="principles">
+        <li data-theme-list="guiding_principles" data-theme-index="0" data-en="Christ-centered in character, teaching, and service." data-my="အကျင့်စရိုက်၊ သွန်သင်ခြင်းနှင့် အမှုတော်ဆောင်ခြင်းအားလုံး၌ ခရစ်တော်ကို ဗဟိုပြုခြင်း။">Christ-centered in character, teaching, and service.</li>
+        <li data-theme-list="guiding_principles" data-theme-index="1" data-en="Grounded in Scripture and guided by prayer." data-my="သမ္မာကျမ်းစာ၌ အခြေခံ၍ ဆုတောင်းခြင်းဖြင့် လမ်းညွှန်မှုခံယူခြင်း။">Grounded in Scripture and guided by prayer.</li>
+        <li data-theme-list="guiding_principles" data-theme-index="2" data-en="Led by the Holy Spirit and dependent on God's grace." data-my="သန့်ရှင်းသောဝိညာဉ်တော်၏ ဦးဆောင်မှုကို ခံယူ၍ ဘုရားသခင်၏ ကျေးဇူးတော်ကို အားကိုးခြင်း။">Led by the Holy Spirit and dependent on God's grace.</li>
+        <li data-theme-list="guiding_principles" data-theme-index="3" data-en="Serving with humility, love, unity, and integrity." data-my="နှိမ့်ချခြင်း၊ မေတ္တာ၊ စည်းလုံးညီညွတ်ခြင်းနှင့် ဖြောင့်မတ်ခြင်းတို့ဖြင့် အမှုတော်ဆောင်ခြင်း။">Serving with humility, love, unity, and integrity.</li>
+        <li data-theme-list="guiding_principles" data-theme-index="4" data-en="Stewarding people, time, gifts, and resources faithfully." data-my="လူများ၊ အချိန်၊ ဆုကျေးဇူးများနှင့် အရင်းအမြစ်များကို သစ္စာရှိစွာ စီမံအုပ်ချုပ်ခြင်း။">Stewarding people, time, gifts, and resources faithfully.</li>
+        <li data-theme-list="guiding_principles" data-theme-index="5" data-en="Taking the next faithful step and helping others do the same." data-my="ယုံကြည်ခြင်းဖြင့် နောက်တစ်လှမ်းကို လှမ်းပြီး အခြားသူများလည်း ထိုသို့ပြုနိုင်ရန် ကူညီခြင်း။">Taking the next faithful step and helping others do the same.</li>
+      </ul>
+    </section>
+
+    <section class="section declaration" aria-labelledby="declarationHeading">
+      <h2 id="declarationHeading" data-en="Annual Declaration" data-my="နှစ်ပတ်လုံး ကြွေးကြော်ချက်">Annual Declaration</h2>
+      <p class="declaration-copy" data-theme-key="annual_declaration" data-en="By God's grace, we will keep our eyes on Jesus, leave behind what holds us back, and press on toward the purpose and calling God has set before us. We will grow in Christ, make disciples, serve with love, and advance together for His glory." data-my="ဘုရားသခင်၏ ကျေးဇူးတော်အားဖြင့် ယေရှုကို မျက်မှောက်ပြုကာ နောက်သို့ဆွဲထားသောအရာများကို ချန်ထားပြီး ကိုယ်တော်ရှေ့၌ ချမှတ်ထားတော်မူသော ရည်ရွယ်ချက်နှင့် ခေါ်တော်မူခြင်းဆီသို့ ဆက်လက်ပြေးဝင်ကြမည်။ ခရစ်တော်၌ ကြီးထွားကာ တပည့်တော်များပြုစုခြင်း၊ မေတ္တာဖြင့် အမှုတော်ဆောင်ခြင်းနှင့် ကိုယ်တော်၏ဘုန်းတော်အတွက် အတူတကွ ရှေ့သို့ချီတက်ခြင်းကို ပြုကြမည်။">By God's grace, we will keep our eyes on Jesus, leave behind what holds us back, and press on toward the purpose and calling God has set before us. We will grow in Christ, make disciples, serve with love, and advance together for His glory.</p>
+    </section>
+  </main>
+
+  <footer class="footer"><p>New Thing Makers Ministry · 2027</p></footer>
+  <script>
+    (() => {
+      const englishButton = document.getElementById("englishBtn");
+      const myanmarButton = document.getElementById("myanmarBtn");
+      let currentLanguage = "en";
+      const setLanguage = (language) => {
+        currentLanguage = language;
+        document.documentElement.lang = language;
+        document.querySelectorAll("[data-en][data-my]").forEach((element) => {
+          element.textContent = element.dataset[language];
+        });
+        englishButton.setAttribute("aria-pressed", String(language === "en"));
+        myanmarButton.setAttribute("aria-pressed", String(language === "my"));
+      };
+      englishButton.addEventListener("click", () => setLanguage("en"));
+      myanmarButton.addEventListener("click", () => setLanguage("my"));
+
+      const setBilingualText = (element, value) => {
+        if (!value || typeof value.en !== "string" || typeof value.my !== "string") return;
+        element.dataset.en = value.en;
+        element.dataset.my = value.my;
+      };
+      const loadThemeContent = async () => {
+        try {
+          const response = await fetch("content/2027-theme.json", { cache: "no-store" });
+          if (!response.ok) throw new Error(`Theme content request failed (${response.status})`);
+          const content = await response.json();
+          document.querySelectorAll("[data-theme-key]").forEach((element) => {
+            setBilingualText(element, content[element.dataset.themeKey]);
+          });
+          document.querySelectorAll("[data-theme-list]").forEach((element) => {
+            const items = content[element.dataset.themeList];
+            const item = Array.isArray(items) ? items[Number(element.dataset.themeIndex)] : null;
+            if (!item) return;
+            const part = element.dataset.themePart;
+            if (part) setBilingualText(element, item[part]);
+            else setBilingualText(element, item);
+          });
+          setLanguage(currentLanguage);
+        } catch (error) {
+          console.error("Could not load 2027 theme content; using the page's built-in text.", error);
+        }
+      };
+      loadThemeContent();
+    })();
+  </script>
+</body>
+</html>
