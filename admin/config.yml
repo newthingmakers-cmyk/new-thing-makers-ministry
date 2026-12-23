@@ -13,7 +13,7 @@ collections:
     folder: "devotionals"
     create: true
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
-    summary: "{{day}} — {{title_en}} / {{title_my}}"
+    summary: "{{fields.day}} — {{title_en}} / {{title_my}}"
     sortable_fields:
       - field: "day"
         label: "Day Number"

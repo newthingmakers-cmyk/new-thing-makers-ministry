@@ -36,8 +36,9 @@ application_my: |
   ✅ ငါ့ကို နာကျင်စေခဲ့သူတွေအပေါ် ဘုရားသခင်ရဲ့ ချစ်ခြင်းမေတ္တာနဲ့အညီ ချစ်ခင်ပြီး ကျေးဇူးပြုနေမိရဲ့လား။
 decision_en: "From today onward, I will not only receive God's love but also seek to become someone who loves, forgives, and shows kindness to others as the Lord does."
 decision_my: "ယနေ့မှစ၍ ဘုရားသခင်၏ မေတ္တာကို ခံယူရုံသာမက ကိုယ်တော်နည်းတူ သူတစ်ပါးကို ချစ်ခင်ခွင့်လွှတ်ပြီး ကျေးဇူးပြုတတ်သူတစ်ယောက် ဖြစ်လာရန် ကြိုးစားမည်။"
-prayer_en: "Heavenly Father, please remove the pain and bitterness from my heart. Give me the strength to forgive and love those who have hurt me. Help me to become someone who loves and shows kindness just as You do.
-In the name of Jesus Christ, I pray. Amen."
+prayer_en: >-
+  Heavenly Father, please remove the pain and bitterness from my heart. Give me the strength to forgive and love those who have hurt me. Help me to become someone who loves and shows kindness just as You do.
+  In the name of Jesus Christ, I pray. Amen.
 prayer_my: |
   အဖဘုရား၊ ကျွန်ုပ်နှလုံးသားထဲက နာကျင်မှုနဲ့ ခါးသီးမှုတွေကို ဖယ်ရှားပေးတော်မူပါ။ ကျွန်ုပ်ကို နာကျင်စေသူတွေကို ခွင့်လွှတ်ချစ်ခင်နိုင်ဖို့ ခွန်အားပေးပြီး ကိုယ်တော်နည်းတူ ချစ်တတ်၊ ကျေးဇူးပြုတတ်သူ ဖြစ်စေတော်မူပါ။
 
