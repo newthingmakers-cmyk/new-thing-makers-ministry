@@ -9,12 +9,18 @@ public_folder: "/images"
 collections:
   - name: "devotional"
     label: "Daily Devotional"
+    identifier_field: "title_en"
     folder: "devotionals"
     create: true
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{day}} — {{title_en}} / {{title_my}}"
+    sortable_fields:
+      - field: "day"
+        label: "Day Number"
+        default_sort: asc
     fields:
       - { label: "Date", name: "date", widget: "datetime" }
-      - { label: "Day Number", name: "day", widget: "string", required: false }
+      - { label: "Day Number", name: "day", widget: "string", required: true, pattern: ['^[0-9]{3}$', 'Use a three-digit number, for example 013.'] }
       - { label: "Author - English", name: "author_en", widget: "string", default: "Joseph Chan" }
       - { label: "Author - Myanmar", name: "author_my", widget: "string", default: "သိက္ခာတော်ရ ဆရာစိုးမိုးနိုင်" }
       - { label: "Theme - English", name: "theme_en", widget: "string", required: false }
