@@ -76,7 +76,6 @@ h3{color:var(--green2);margin:0 0 8px}
 .search{width:100%;padding:11px 14px;border:1px solid #cbd5cf;border-radius:10px;background:#fff}
 .devotional-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:clamp(18px,4vw,34px);box-shadow:0 8px 26px #20372d0a}
 .devotional-title{font-size:clamp(1.55rem,4vw,2.2rem);color:var(--green);margin:0 0 18px}
-.devotional-theme{color:var(--green2);font-weight:700;margin:0 0 5px}
 .date{font-family:Arial,sans-serif;color:var(--muted);font-size:.9rem;margin:0 0 6px}
 .devotional-card h3{font-size:1.08rem;margin:24px 0 7px}
 .verse{padding:15px 18px;background:#f5f3eb;border-left:4px solid var(--gold);border-radius:0 10px 10px 0;white-space:pre-wrap;overflow-wrap:anywhere}
@@ -440,7 +439,7 @@ function normalize(data,filename,url,rawText){
  const myRef=(String(old.verse.my||"").match(/(?:လုကာ|မဿဲ|မာကု|ယောဟန်|တမန်တော်ဝတ္ထု|ရောမ)\s*[၀-၉0-9]+[:：][၀-၉0-9]+(?:[-–][၀-၉0-9]+)?/)||[])[0]||"";
  if(myRef)old.verse.my=old.verse.my.replace(myRef,"").trim();
  const f=(key,oldKey,lang)=>{const value=data[key]||((oldKey&&old[oldKey])?old[oldKey][lang]:"")||"";return Array.isArray(value)?value.map(v=>String(v).trim()).filter(Boolean):String(value).trim();};
- return {filename,url,date:normalizeDate(data.date,filename),day:String(data.day||"").trim(),author_en:f("author_en",null,"en"),author_my:f("author_my",null,"my"),theme_en:f("theme_en",null,"en"),theme_my:f("theme_my",null,"my"),
+ return {filename,url,date:normalizeDate(data.date,filename),day:String(data.day||"").trim(),author_en:f("author_en",null,"en"),author_my:f("author_my",null,"my"),
  title_en:f("title_en","title","en"),title_my:f("title_my","title","my"),
  verse_en:f("verse_en","verse","en"),verse_my:f("verse_my","verse","my"),scripture_en:f("scripture_en",null,"en")||detectedRef,scripture_my:f("scripture_my",null,"my")||myRef,
  reflection_en:f("reflection_en","reflection","en"),reflection_my:f("reflection_my","reflection","my"),
@@ -468,7 +467,6 @@ function applicationItems(content){
 function hashFile(){const m=location.hash.match(/(?:^#|&)devotional=([^&]+)/);if(!m)return"";try{return decodeURIComponent(m[1]);}catch{return m[1];}}
 function show(d,updateHash=true){
  if(!d)return;
- const theme=localized(d,"theme");
  const title=localized(d,"title")||(language==="my"?"နေ့စဉ်ဝိညာဉ်ရေးရာ ဝေငှချက်":"Daily Devotional");
  const author=localized(d,"author");
  let verse=localized(d,"verse");
@@ -478,7 +476,7 @@ function show(d,updateHash=true){
  }
  const reference=verse?`<p class="scripture-reference">${esc(verse)}</p>`:"";
  const verseBlock=scripture?`<section><h3>${esc(TEXT[language].verse)}</h3><div class="verse">${esc(contentText(scripture))}</div></section>`:"";
- $("devotionalCard").innerHTML=`<p class="date">${esc(dateLabel(d.date))}${d.day?" · "+esc(language==="my"?"နေ့ "+d.day:"Day "+d.day):""}</p>${theme?`<p class="devotional-theme">${esc(theme)}</p>`:""}<h2 class="devotional-title">${esc(title)}</h2>${author ? `<p class="author">${esc(language==="my"?"ရေးသားသူ":"Written by")}: ${esc(author)}</p>` : ""}${verseBlock}${block(TEXT[language].reflection,localized(d,"reflection"))}${block(TEXT[language].truth,localized(d,"truth"),"truth")}${block(TEXT[language].application,applicationItems(localized(d,"application")),"application-list")}${block(TEXT[language].decision,localized(d,"decision"),"decision")}${block(TEXT[language].prayer,localized(d,"prayer"))}`;
+ $("devotionalCard").innerHTML=`<p class="date">${esc(dateLabel(d.date))}${d.day?" · "+esc(language==="my"?"နေ့ "+d.day:"Day "+d.day):""}</p><h2 class="devotional-title">${esc(title)}</h2>${author ? `<p class="author">${esc(language==="my"?"ရေးသားသူ":"Written by")}: ${esc(author)}</p>` : ""}${verseBlock}${block(TEXT[language].reflection,localized(d,"reflection"))}${block(TEXT[language].truth,localized(d,"truth"),"truth")}${block(TEXT[language].application,applicationItems(localized(d,"application")),"application-list")}${block(TEXT[language].decision,localized(d,"decision"),"decision")}${block(TEXT[language].prayer,localized(d,"prayer"))}`;
  $("devotionalCard").hidden=false;$("status").hidden=true;if(updateHash&&d.filename)history.replaceState(null,"",`#devotional=${encodeURIComponent(d.filename)}`);
 }
 
@@ -489,7 +487,6 @@ function exportDevotionalPDF(size,lang){
  const isMy=lang==="my";
  const pick=(en,my)=>contentText(isMy?(my||""):(en||"")).trim();
  const title=pick(d.title_en,d.title_my)||(isMy?"နေ့စဉ်ဝိညာဉ်ရေးရာ ဝေငှချက်":"Daily Devotional");
- const theme=pick(d.theme_en,d.theme_my);
  const verse=pick(d.verse_en,d.verse_my);
  const scripture=pick(d.scripture_en,d.scripture_my);
  const reflection=pick(d.reflection_en,d.reflection_my);
@@ -508,7 +505,7 @@ function exportDevotionalPDF(size,lang){
  const section=(label,value,kind="body-copy")=>value?`<section><h3>${esc(label)}</h3><div class="${kind}">${pdfEscape(value)}</div></section>`:"";
  const list=application.length?`<ul>${application.map(item=>`<li>${pdfEscape(item)}</li>`).join("")}</ul>`:"";
  const content=`
- <header><p class="date">${esc(d.date||"")}${d.day?" · "+(isMy?"နေ့ ":"Day ")+esc(d.day):""}</p>${theme?`<p class="theme">${esc(theme)}</p>`:""}<h1>${esc(title)}</h1></header>
+ <header><p class="date">${esc(d.date||"")}${d.day?" · "+(isMy?"နေ့ ":"Day ")+esc(d.day):""}</p><h1>${esc(title)}</h1></header>
  ${section(labels.verse,verse,"verse")}
  ${section(labels.scripture,scripture)}
  ${section(labels.reflection,reflection)}
@@ -524,7 +521,7 @@ function exportDevotionalPDF(size,lang){
  @page{size:${size};margin:${size==="A4"?"9mm":"7mm"}}
  *{box-sizing:border-box}
  body{font-family:${isMy?'"Noto Sans Myanmar","Myanmar Text",sans-serif':'Georgia,serif'};color:#1f2937;line-height:1.32;font-size:${size==="A4"?"9":"7.5"}pt;margin:0}
- h1{font-size:1.65em;line-height:1.2;color:#12345a;margin:0 0 .45em}.theme{font-weight:bold;color:#1d4e89;margin:.1em 0}
+ h1{font-size:1.65em;line-height:1.2;color:#12345a;margin:0 0 .45em}
  h3{font-size:1.12em;line-height:1.2;color:#1d4e89;margin:.75em 0 .3em;border-bottom:1px solid #e5e7eb;padding-bottom:2px}
  p{margin:.2em 0}.date{font: .85em Arial,sans-serif;color:#667085}
  section{break-inside:avoid;margin-bottom:.55em}
@@ -551,7 +548,7 @@ function exportDevotionalPDF(size,lang){
  <\/script></body></html>`);
  win.document.close();
 }
-function matches(d,q){return !q||[d.theme_en,d.theme_my,d.title_en,d.title_my,d.verse_en,d.verse_my,d.scripture_en,d.scripture_my,d.reflection_en,d.reflection_my,d.truth_en,d.truth_my,d.application_en,d.application_my,d.decision_en,d.decision_my,d.prayer_en,d.prayer_my,d.filename,d.rawText].join(" ").toLowerCase().includes(q.toLowerCase());}
+function matches(d,q){return !q||[d.title_en,d.title_my,d.verse_en,d.verse_my,d.scripture_en,d.scripture_my,d.reflection_en,d.reflection_my,d.truth_en,d.truth_my,d.application_en,d.application_my,d.decision_en,d.decision_my,d.prayer_en,d.prayer_my,d.filename,d.rawText].join(" ").toLowerCase().includes(q.toLowerCase());}
 function renderArchive(){
  const filtered=devotionals.filter(d=>matches(d,$("searchInput").value.trim()));
  if(!filtered.length){$("archiveList").innerHTML=`<p class="status">${esc(TEXT[language].empty)}</p>`;return;}

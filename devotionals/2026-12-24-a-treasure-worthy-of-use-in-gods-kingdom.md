@@ -3,8 +3,6 @@ date: 2026-12-24T06:00:00+08:00
 day: "012"
 author_en: Joseph Chan
 author_my: သိက္ခာတော်ရ ဆရာစိုးမိုးနိုင်
-theme_en: TAKE DOMINION
-theme_my: စိုးမိုးနိုင်
 title_en: A TREASURE WORTHY OF USE IN GOD'S KINGDOM
 title_my: နိုင်ငံတော်၌အသုံးခံထိုက်သောဘဏ္ဍာ
 verse_en: >-
