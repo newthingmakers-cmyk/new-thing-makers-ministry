@@ -577,7 +577,7 @@ async function load(){
    if(!indexResponse.ok)throw Error("Devotional index "+indexResponse.status);
    const names=await indexResponse.json();
    if(!Array.isArray(names))throw Error("Invalid devotional index");
-   sources=names.filter(name=>typeof name==="string"&&name.toLowerCase().endsWith(".md")).map(name=>({name,url:`devotionals/${encodeURIComponent(name)}`}));
+   sources=names.filter(name=>typeof name==="string"&&name.toLowerCase().endsWith(".md")).map(name=>({name,url:`https://raw.githubusercontent.com/${REPO}/${BRANCH}/devotionals/${encodeURIComponent(name)}`}));
   }
   const results=await Promise.all(sources.map(async file=>{try{const r=await fetch(file.url);if(!r.ok)return null;const text=await r.text();return normalize(parseFrontMatter(text),file.name,file.url,text);}catch{return null;}}));
   const nowMY = getMalaysiaDateTime();
