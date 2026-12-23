@@ -1,0 +1,2 @@
+[build]
+ignore = "test -z \"$INCOMING_HOOK_TITLE\""
