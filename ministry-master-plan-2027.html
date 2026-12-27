@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12345a">
+  <meta name="description" content="New Thing Makers Ministry 2027 Ministry Master Plan, Step 1: Church Foundation and Ministry Direction.">
+  <title>2027 Ministry Master Plan | New Thing Makers Ministry</title>
+  <style>
+    :root{--blue:#12345a;--blue2:#1d4e89;--gold:#d7b66d;--paper:#f7f8f6;--ink:#1f2937;--muted:#667085;--line:#e5e7eb;--soft:#eff4f8}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:76px}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Noto Serif Myanmar","Myanmar Text",serif;line-height:1.75}
+    a{color:inherit}
+    .topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:12px max(18px,calc((100% - 1080px)/2));background:#fff;border-bottom:1px solid var(--line)}
+    .brand{color:var(--blue);font-family:Arial,sans-serif;font-weight:700;letter-spacing:.04em;text-decoration:none}
+    .nav-actions{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}
+    .nav-link,.lang-button{display:inline-block;border:1px solid #cbd5cf;border-radius:999px;padding:7px 13px;background:#fff;color:var(--blue);font:700 .9rem Arial,sans-serif;text-decoration:none;cursor:pointer}
+    .nav-link:hover,.nav-link:focus,.lang-button:hover,.lang-button:focus{background:var(--soft)}
+    .lang-button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+    .hero{padding:clamp(46px,8vw,84px) 18px;text-align:center;color:#fff;background:linear-gradient(135deg,#12345a,#1d4e89);border-bottom:5px solid var(--gold)}
+    .hero-inner{max-width:900px;margin:auto}
+    .eyebrow{margin:0 0 10px;color:var(--gold);font:700 .8rem Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+    h1{margin:0;color:#fff;font-size:clamp(2rem,5vw,3.5rem);line-height:1.2;text-wrap:balance}
+    .theme-my{margin:14px auto 0;font-size:clamp(1.2rem,3.2vw,1.8rem);font-weight:700;line-height:1.55}
+    .scripture{display:inline-block;margin:22px 0 0;padding:9px 17px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(255,255,255,.1);font-weight:700}
+    main{max-width:1080px;margin:0 auto;padding:36px 18px 54px}
+    .intro{text-align:center;max-width:850px;margin:0 auto 28px;color:#45534d}
+    .section{margin:20px 0 28px;padding:clamp(20px,4vw,34px);background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 26px #20372d08;scroll-margin-top:84px}
+    h2{margin:0 0 15px;color:var(--blue);font-size:clamp(1.35rem,3vw,1.8rem);line-height:1.4}
+    h3{margin:0 0 8px;color:var(--blue2);font-size:1.12rem;line-height:1.5}
+    p{margin:0 0 10px}
+    ul,ol{margin:8px 0 0;padding-left:1.4rem}
+    li{padding:3px 0}
+    .two-col,.card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .card{height:100%;padding:20px;background:#fff;border:1px solid var(--line);border-radius:14px}
+    .vision-mission .card{background:#f8faf9}
+    .value-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none;counter-reset:values}
+    .value-list li{position:relative;padding:14px 16px 14px 52px;border-radius:12px;background:var(--soft);counter-increment:values}
+    .value-list li:before{position:absolute;left:14px;top:13px;display:grid;place-items:center;width:27px;height:27px;border-radius:50%;background:var(--blue);color:#fff;content:counter(values);font:700 .85rem Arial,sans-serif}
+    .value-list strong{display:block;color:var(--blue2)}
+    .note{margin-top:14px;padding:15px 17px;border-left:4px solid var(--gold);border-radius:0 10px 10px 0;background:#faf8f1}
+    .steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:12px 0 0;padding:0;list-style:none}
+    .steps li{padding:11px 8px;text-align:center;border-radius:10px;background:var(--soft);color:var(--blue);font-weight:700}
+    .team-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none;counter-reset:teams}
+    .team-list li{padding:16px;border:1px solid var(--line);border-radius:12px;counter-increment:teams}
+    .team-list li:last-child{grid-column:1/-1}
+    .team-list strong{display:block;color:var(--blue2)}
+    .roadmap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
+    .roadmap li{padding:13px 16px;border:1px solid var(--line);border-radius:10px;background:#f8faf9;color:var(--blue);font-weight:700}
+    .footer{text-align:center;padding:23px 16px;background:#102c27;color:#dce6df;border-top:4px solid var(--gold)}
+    .footer p{margin:0}
+    @media(max-width:650px){.topbar{justify-content:center;padding:11px 12px}.brand{width:100%;text-align:center}.nav-actions{width:100%}.two-col,.card-grid,.value-list,.team-list,.roadmap{grid-template-columns:1fr}.team-list li:last-child{grid-column:auto}.steps{grid-template-columns:1fr}.section{margin:16px 0 22px;padding:20px}.hero{padding:46px 16px}.scripture{border-radius:14px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <nav class="topbar" aria-label="Main navigation">
+    <a class="brand" href="index.html">New Thing Makers Ministry</a>
+    <div class="nav-actions">
+      <a class="nav-link" href="index.html" data-en="← Home" data-my="← ပင်မစာမျက်နှာ">← Home</a>
+      <a class="nav-link" href="2027-theme.html" data-en="2027 Theme" data-my="၂၀၂၇ ခုနှစ် ဆောင်ပုဒ်">2027 Theme</a>
+      <button class="lang-button" id="englishBtn" type="button" aria-pressed="true">English</button>
+      <button class="lang-button" id="myanmarBtn" type="button" aria-pressed="false">မြန်မာ</button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow" data-en="New Thing Makers Ministry · 2027 Ministry Master Plan" data-my="New Thing Makers Ministry · ၂၀၂၇ အမှုတော် မဟာစီမံကိန်း">New Thing Makers Ministry · 2027 Ministry Master Plan</p>
+      <h1 data-en="Church Foundation &amp; Ministry Direction" data-my="အသင်းတော်အခြေခံနှင့် အမှုတော်လမ်းညွှန်ချက်">Church Foundation &amp; Ministry Direction</h1>
+      <p class="theme-my" data-en="2027 – YEAR OF DIVINE MANIFESTATION" data-my="ဘုရားသခင်၏ ထင်ရှားပေါ်လွင်ခြင်းနှစ်">2027 – YEAR OF DIVINE MANIFESTATION</p>
+      <p class="scripture" data-en="Main Scripture: Ephesians 3:20–21" data-my="အဓိကကျမ်းချက် — ဧဖက် ၃:၂၀–၂၁">Main Scripture: Ephesians 3:20–21</p>
+    </div>
+  </header>
+
+  <main>
+    <p class="intro" data-en="Step 1 establishes the church's foundation and ministry direction for 2027." data-my="အဆင့် ၁ တွင် ၂၀၂၇ ခုနှစ်အတွက် အသင်းတော်၏ အခြေခံနှင့် အမှုတော်လမ်းညွှန်ချက်ကို သတ်မှတ်ထားပါသည်။">Step 1 establishes the church's foundation and ministry direction for 2027.</p>
+
+    <section class="section" id="annual-theme">
+      <h2 data-en="1.1 Annual Theme" data-my="၁.၁ နှစ်ပတ်လည်ဆောင်ပုဒ်">1.1 Annual Theme</h2>
+      <h3 data-en="2027 – YEAR OF DIVINE MANIFESTATION" data-my="ဘုရားသခင်၏ ထင်ရှားပေါ်လွင်ခြင်းနှစ်">2027 – YEAR OF DIVINE MANIFESTATION</h3>
+      <p data-en="Main Scripture: Ephesians 3:20–21." data-my="အဓိကကျမ်းချက် — ဧဖက် ၃:၂၀–၂၁။">Main Scripture: Ephesians 3:20–21.</p>
+      <p data-en="God Himself is the primary actor. His presence, power, love, and glory are manifested through individual lives, families, the church, and ministry. This theme points to God's work, not human achievement or self-effort." data-my="အဓိကလုပ်ဆောင်တော်မူသူမှာ ဘုရားသခင်ကိုယ်တော်တိုင် ဖြစ်တော်မူသည်။ ကိုယ်တော်၏ မျက်မှောက်တော်၊ တန်ခိုးတော်၊ ချစ်ခြင်းမေတ္တာနှင့် ဘုန်းတော်တို့သည် တစ်ဦးချင်းအသက်တာများ၊ မိသားစုများ၊ အသင်းတော်နှင့် အမှုတော်လုပ်ငန်းများအားဖြင့် ထင်ရှားပေါ်လွင်လာမည်။ ဤဆောင်ပုဒ်သည် လူ့အောင်မြင်မှု သို့မဟုတ် ကိုယ်ပိုင်အားထုတ်မှုကို မဟုတ်ဘဲ ဘုရားသခင်၏ လုပ်ဆောင်တော်မူခြင်းကို ညွှန်ပြသည်။">God Himself is the primary actor. His presence, power, love, and glory are manifested through individual lives, families, the church, and ministry. This theme points to God's work, not human achievement or self-effort.</p>
+    </section>
+
+    <section class="section vision-mission">
+      <div class="two-col">
+        <article class="card">
+          <h2 data-en="1.2 Church Vision" data-my="၁.၂ အသင်းတော်မျှော်မှန်းချက်">1.2 Church Vision</h2>
+          <p data-en="To become a Christ-centered, Spirit-filled, Bible-based, disciple-making, Kingdom-minded, leadership-developing, and mission-focused church." data-my="ခရစ်တော်ကို ဗဟိုပြု၍၊ သန့်ရှင်းသောဝိညာဉ်တော်နှင့် ပြည့်ဝ၍၊ သမ္မာကျမ်းစာအပေါ် အခြေခံ၍၊ တပည့်တော်များကို မွေးထုတ်ကာ၊ ဘုရားသခင်၏နိုင်ငံတော်ကို ဦးစားပေးပြီး၊ ခေါင်းဆောင်များကို ပြုစုပျိုးထောင်ကာ သာသနာပြုလုပ်ငန်းကို အာရုံစိုက်သော အသင်းတော်ဖြစ်လာရန်။">To become a Christ-centered, Spirit-filled, Bible-based, disciple-making, Kingdom-minded, leadership-developing, and mission-focused church.</p>
+        </article>
+        <article class="card">
+          <h2 data-en="1.3 Church Mission" data-my="၁.၃ အသင်းတော်သာသနာ">1.3 Church Mission</h2>
+          <p data-en="To glorify God by making disciples of Jesus Christ, building believers through the Word of God, equipping and developing servant leaders, and reaching communities with the love and Gospel of Christ through the power of the Holy Spirit." data-my="ဘုရားသခင်၏ ဘုန်းတော်ထင်ရှားစေရန် ယေရှုခရစ်၏ တပည့်တော်များကို မွေးထုတ်ခြင်း၊ ဘုရားသခင်၏ နှုတ်ကပတ်တော်အားဖြင့် ယုံကြည်သူများကို တည်ဆောက်ခြင်း၊ အစေခံခေါင်းဆောင်များကို ပြုစုပျိုးထောင်ခြင်းနှင့် သန့်ရှင်းသောဝိညာဉ်တော်၏ တန်ခိုးတော်အားဖြင့် ခရစ်တော်၏ ချစ်ခြင်းမေတ္တာနှင့် ဧဝံဂေလိတရားကို လူမှုအသိုင်းအဝိုင်းများထံ ရောက်ရှိစေခြင်းအားဖြင့် ဘုရားသခင်၏ ဘုန်းတော်ကို ထင်ရှားစေမည်။">To glorify God by making disciples of Jesus Christ, building believers through the Word of God, equipping and developing servant leaders, and reaching communities with the love and Gospel of Christ through the power of the Holy Spirit.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 data-en="1.4 Core Values" data-my="၁.၄ အဓိကတန်ဖိုးများ">1.4 Core Values</h2>
+      <ol class="value-list">
+        <li><strong data-en="Biblical Authority" data-my="နှုတ်ကပတ်တော်၏ အာဏာတော်">Biblical Authority</strong></li>
+        <li><strong data-en="Christ-Centered Worship" data-my="ခရစ်တော်ကို ဗဟိုပြုသော ဝတ်ပြုကိုးကွယ်ခြင်း">Christ-Centered Worship</strong></li>
+        <li><strong data-en="Dependence on the Holy Spirit" data-my="သန့်ရှင်းသောဝိညာဉ်တော်ကို မှီခိုခြင်း">Dependence on the Holy Spirit</strong></li>
+        <li><strong data-en="Spiritual Leadership and Godly Submission" data-my="ဝိညာဉ်ရေးရာ ဦးဆောင်မှုနှင့် ဘုရားသခင်၏ အလိုတော်အောက်၌ နာခံလိုက်လျှောက်ခြင်း">Spiritual Leadership and Godly Submission</strong><span data-en="The church honors the Scripture-consistent spiritual guidance and leadership of the Pastor, its spiritual father, and follows together in unity according to God's will and Word." data-my="အသင်းတော်၏ ဝိညာဉ်ရေးဖခင်ဖြစ်သော သင်းအုပ်ဆရာ၏ သမ္မာကျမ်းစာနှင့်ညီညွတ်သည့် ဝိညာဉ်ရေးရာ လမ်းညွှန်မှုနှင့် ဦးဆောင်မှုကို လေးစားတန်ဖိုးထားကာ၊ ဘုရားသခင်၏ အလိုတော်နှင့် နှုတ်ကပတ်တော်အတိုင်း တစ်စိတ်တစ်ဝမ်းတည်း နာခံလိုက်လျှောက်ကြမည်။">The church honors the Scripture-consistent spiritual guidance and leadership of the Pastor, its spiritual father, and follows together in unity according to God's will and Word.</span></li>
+        <li><strong data-en="Discipleship" data-my="တပည့်တော်ဖြစ်ခြင်းနှင့် တပည့်တော်ပြုလုပ်ခြင်း">Discipleship</strong></li>
+        <li><strong data-en="Servant Leadership" data-my="အစေခံခေါင်းဆောင်မှု">Servant Leadership</strong></li>
+        <li><strong data-en="Love and Unity" data-my="ချစ်ခြင်းမေတ္တာနှင့် စည်းလုံးညီညွတ်ခြင်း">Love and Unity</strong></li>
+        <li><strong data-en="Mission and Kingdom Focus" data-my="သာသနာနှင့် ဘုရားသခင်၏ နိုင်ငံတော်ကို ဦးစားပေးခြင်း">Mission and Kingdom Focus</strong></li>
+      </ol>
+      <p class="note" data-en="Supporting Scriptures for Value 4: Hebrews 13:17; 1 Peter 5:2–3; Acts 5:29. Pastoral authority remains under Christ and Scripture; it is not unlimited or unaccountable." data-my="တန်ဖိုး ၄ အတွက် အထောက်အကူပြုကျမ်းချက်များ — ဟေဗြဲ ၁၃:၁၇၊ ၁ ပေတရု ၅:၂–၃၊ တမန်တော်ဝတ္ထု ၅:၂၉။ သင်းအုပ်ဆရာ၏ အာဏာသည် ခရစ်တော်နှင့် သမ္မာကျမ်းစာအောက်၌သာ ရှိပြီး အကန့်အသတ်မဲ့ခြင်း သို့မဟုတ် တာဝန်ခံမှုကင်းမဲ့ခြင်း မရှိပါ။">Supporting Scriptures for Value 4: Hebrews 13:17; 1 Peter 5:2–3; Acts 5:29. Pastoral authority remains under Christ and Scripture; it is not unlimited or unaccountable.</p>
+    </section>
+
+    <section class="section">
+      <h2 data-en="1.5 Church Identity &amp; Ministry Philosophy" data-my="၁.၅ အသင်းတော်အမှတ်သညာနှင့် အမှုတော်ခံယူချက်">1.5 Church Identity &amp; Ministry Philosophy</h2>
+      <div class="two-col">
+        <article class="card">
+          <h3 data-en="Church Identity" data-my="အသင်းတော်အမှတ်သညာ">Church Identity</h3>
+          <p><strong>New Thing Makers Church</strong><br>အမှုတော်သစ် ဖော်ဆောင်သူများ</p>
+          <h3 data-en="Tagline" data-my="ဆောင်ပုဒ်">Tagline</h3>
+          <p>God at Work Through Us.<br>ကျွန်ုပ်တို့အားဖြင့် ဘုရားသခင် အမှုတော်ပြုလုပ်နေခြင်း။</p>
+        </article>
+        <article class="card">
+          <h3 data-en="Ministry Philosophy" data-my="အမှုတော်ခံယူချက်">Ministry Philosophy</h3>
+          <p data-en="The church exists to build people who do God's will, not merely to construct an institution or building." data-my="အဖွဲ့အစည်းတစ်ခု သို့မဟုတ် အဆောက်အအုံတစ်ခုကို တည်ဆောက်ရန်သာမက ဘုရားသခင်၏ အလိုတော်ကို ဆောင်ရွက်သူများကို တည်ဆောက်ရန် အသင်းတော် တည်ရှိသည်။">The church exists to build people who do God's will, not merely to construct an institution or building.</p>
+          <h3 data-en="Spiritual Foundation" data-my="ဝိညာဉ်ရေးရာအခြေခံ">Spiritual Foundation</h3>
+          <ol>
+            <li data-en="God's Word" data-my="ဘုရားသခင်၏ နှုတ်ကပတ်တော်">God's Word</li>
+            <li data-en="Lordship of Jesus Christ" data-my="ယေရှုခရစ်၏ အုပ်စိုးတော်မူခြင်း">Lordship of Jesus Christ</li>
+            <li data-en="Ministry of the Holy Spirit" data-my="သန့်ရှင်းသောဝိညာဉ်တော်၏ အမှုတော်">Ministry of the Holy Spirit</li>
+            <li data-en="Prayer and Worship" data-my="ဆုတောင်းခြင်းနှင့် ဝတ်ပြုကိုးကွယ်ခြင်း">Prayer and Worship</li>
+            <li data-en="Holy Living" data-my="သန့်ရှင်းသောအသက်တာ">Holy Living</li>
+          </ol>
+        </article>
+        <article class="card">
+          <h3 data-en="Pastoral Leadership" data-my="သင်းအုပ်ဆရာ၏ ဦးဆောင်မှု">Pastoral Leadership</h3>
+          <p data-en="The Pastor serves as the spiritual father and shepherd of the church, providing biblical leadership, teaching, guidance, and pastoral care. Members are encouraged to honor and follow biblical pastoral guidance in accordance with God's Word and will." data-my="သင်းအုပ်ဆရာသည် အသင်းတော်၏ ဝိညာဉ်ရေးဖခင်နှင့် သိုးထိန်းအဖြစ် သမ္မာကျမ်းစာနှင့်ညီသော ဦးဆောင်မှု၊ သွန်သင်မှု၊ လမ်းညွှန်မှုနှင့် သင်းအုပ်စောင့်ရှောက်မှုကို ပေးပါသည်။ အသင်းသားများသည် ဘုရားသခင်၏ နှုတ်ကပတ်တော်နှင့် အလိုတော်နှင့်အညီ သမ္မာကျမ်းစာအခြေပြု သင်းအုပ်ဆရာ၏ လမ်းညွှန်မှုကို လေးစားလိုက်နာရန် တိုက်တွန်းခံရပါသည်။">The Pastor serves as the spiritual father and shepherd of the church, providing biblical leadership, teaching, guidance, and pastoral care. Members are encouraged to honor and follow biblical pastoral guidance in accordance with God's Word and will.</p>
+          <p data-en="Principles: Spiritual Covering, Biblical Leadership, Shepherding, Accountability, and Godly Submission." data-my="အခြေခံမူများ — ဝိညာဉ်ရေးရာ အကာအကွယ်နှင့် လမ်းညွှန်မှု၊ သမ္မာကျမ်းစာအခြေပြု ဦးဆောင်မှု၊ သိုးထိန်းစောင့်ရှောက်မှု၊ တာဝန်ခံမှုနှင့် ဘုရားတရားနှင့်ညီသော နာခံမှု။">Principles: Spiritual Covering, Biblical Leadership, Shepherding, Accountability, and Godly Submission.</p>
+          <p class="note">1 Peter 5:2–4; Hebrews 13:17; Acts 5:29.</p>
+        </article>
+        <article class="card">
+          <h3 data-en="Discipleship Philosophy" data-my="တပည့်တော်ပြုစုခြင်း ခံယူချက်">Discipleship Philosophy</h3>
+          <p data-en="The church seeks to build Christlike disciples, not merely increase attendance." data-my="အသင်းတော်သည် တက်ရောက်သူအရေအတွက်ကိုသာ တိုးပွားစေရန်မဟုတ်ဘဲ ခရစ်တော်နှင့်တူသော တပည့်တော်များကို တည်ဆောက်ရန် ကြိုးပမ်းသည်။">The church seeks to build Christlike disciples, not merely increase attendance.</p>
+          <p><strong>Leader မဖြစ်ခင် Disciple ဖြစ်ရမယ်။</strong></p>
+          <p data-en="Discipleship pathway:" data-my="တပည့်တော်ပြုစုရေး လမ်းကြောင်း —">Discipleship pathway:</p>
+          <ol class="steps"><li data-en="Welcome" data-my="ကြိုဆိုခြင်း">Welcome</li><li data-en="Establish" data-my="အခြေခံတည်ဆောက်ခြင်း">Establish</li><li data-en="Grow" data-my="ကြီးထွားခြင်း">Grow</li><li data-en="Serve" data-my="အမှုတော်ဆောင်ခြင်း">Serve</li><li data-en="Multiply" data-my="တိုးပွားစေခြင်း">Multiply</li></ol>
+          <p class="note">Matthew 28:19–20; 2 Timothy 2:2.</p>
+        </article>
+        <article class="card">
+          <h3 data-en="Leadership Development" data-my="ခေါင်းဆောင်မှုဖွံ့ဖြိုးတိုးတက်ရေး">Leadership Development</h3>
+          <p data-en="Develop leaders through spiritual maturity, biblical understanding, godly character, faithfulness, servant-heartedness, and the ability to disciple others." data-my="ဝိညာဉ်ရေးရာရင့်ကျက်မှု၊ သမ္မာကျမ်းစာနားလည်မှု၊ ဘုရားတရားနှင့်ညီသော စရိုက်လက္ခဏာ၊ သစ္စာရှိမှု၊ အစေခံလိုသောစိတ်နှင့် အခြားသူများကို တပည့်တော်ပြုစုနိုင်စွမ်းတို့အားဖြင့် ခေါင်းဆောင်များကို ဖွံ့ဖြိုးစေပါမည်။">Develop leaders through spiritual maturity, biblical understanding, godly character, faithfulness, servant-heartedness, and the ability to disciple others.</p>
+          <p class="note">1 Timothy 3:1–13; 2 Timothy 2:2; Mark 10:43–45.</p>
+        </article>
+        <article class="card">
+          <h3 data-en="Ministry Philosophy" data-my="အမှုတော်ခံယူချက်">Ministry Philosophy</h3>
+          <p data-en="The church's ministry is guided by God's glory, people's growth, Kingdom impact, and faithful stewardship." data-my="အသင်းတော်၏ အမှုတော်ကို ဘုရားသခင်၏ ဘုန်းတော်၊ လူတို့၏ ကြီးထွားမှု၊ နိုင်ငံတော်အပေါ် သက်ရောက်မှုနှင့် သစ္စာရှိသော စီမံခန့်ခွဲမှုတို့ဖြင့် လမ်းညွှန်ထားပါသည်။">The church's ministry is guided by God's glory, people's growth, Kingdom impact, and faithful stewardship.</p>
+          <p class="note">1 Corinthians 10:31; Colossians 3:23–24; 1 Peter 4:10.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 data-en="1.6 Ministry Priorities" data-my="၁.၆ အမှုတော်ဦးစားပေးချက်များ">1.6 Ministry Priorities</h2>
+      <ol class="value-list">
+        <li><strong data-en="Spiritual Formation" data-my="ဝိညာဉ်ရေးရာ အသက်တာတည်ဆောက်ခြင်း">Spiritual Formation</strong></li>
+        <li><strong data-en="Discipleship and Christian Education" data-my="တပည့်တော်ပြုလုပ်ခြင်းနှင့် ခရစ်ယာန်ပညာရေး">Discipleship and Christian Education</strong></li>
+        <li><strong data-en="Leadership Development" data-my="ခေါင်းဆောင်များ ပြုစုပျိုးထောင်ခြင်း">Leadership Development</strong></li>
+        <li><strong data-en="Evangelism, Mission and Community Care" data-my="ဧဝံဂေလိ၊ သာသနာနှင့် လူမှုအသိုင်းအဝိုင်း စောင့်ရှောက်ခြင်း">Evangelism, Mission and Community Care</strong></li>
+        <li><strong data-en="Church Administration and Ministry Systems" data-my="အသင်းတော်စီမံခန့်ခွဲမှုနှင့် အမှုတော်စနစ်များ">Church Administration and Ministry Systems</strong></li>
+      </ol>
+    </section>
+
+    <section class="section">
+      <h2 data-en="1.7 Ministry Structure &amp; Responsibilities" data-my="၁.၇ အမှုတော်ဖွဲ့စည်းပုံနှင့် တာဝန်များ">1.7 Ministry Structure &amp; Responsibilities</h2>
+      <article class="card">
+        <h3 data-en="1.7.1 Church Leadership Structure" data-my="၁.၇.၁ အသင်းတော်ခေါင်းဆောင်မှုဖွဲ့စည်းပုံ">1.7.1 Church Leadership Structure</h3>
+        <ul>
+          <li><strong data-en="Jesus Christ — Head of the Church" data-my="ယေရှုခရစ် — အသင်းတော်၏ ဦးခေါင်းတော်">Jesus Christ — Head of the Church</strong> (Colossians 1:18)</li>
+          <li><strong data-en="Pastor" data-my="သင်းအုပ်ဆရာ">Pastor</strong> — <span data-en="Spiritual leadership, pastoral care, teaching, and shepherding." data-my="ဝိညာဉ်ရေးရာ ဦးဆောင်မှု၊ သင်းအုပ်စောင့်ရှောက်မှု၊ သွန်သင်မှုနှင့် သိုးထိန်းလုပ်ငန်း။">Spiritual leadership, pastoral care, teaching, and shepherding.</span></li>
+          <li><strong data-en="Ministry Leadership Team" data-my="အမှုတော်ခေါင်းဆောင်မှုအဖွဲ့">Ministry Leadership Team</strong> — <span data-en="Coordination, consultation, support, and accountability." data-my="ညှိနှိုင်းဆောင်ရွက်မှု၊ တိုင်ပင်ဆွေးနွေးမှု၊ ပံ့ပိုးမှုနှင့် တာဝန်ခံမှု။">Coordination, consultation, support, and accountability.</span></li>
+        </ul>
+      </article>
+      <article class="card" style="margin-top:16px">
+        <h3 data-en="1.7.2 Ministry Teams and Responsibilities" data-my="၁.၇.၂ အမှုတော်အဖွဲ့များနှင့် တာဝန်များ">1.7.2 Ministry Teams and Responsibilities</h3>
+        <ol class="team-list">
+          <li><strong data-en="Spiritual Life &amp; Worship" data-my="ဝိညာဉ်ရေးအသက်တာနှင့် ဝတ်ပြုကိုးကွယ်ခြင်း">Spiritual Life &amp; Worship</strong><span data-en="Prayer, worship, spiritual life, and spiritual growth." data-my="ဆုတောင်းခြင်း၊ ဝတ်ပြုကိုးကွယ်ခြင်း၊ ဝိညာဉ်ရေးအသက်တာနှင့် ဝိညာဉ်ရေးရာကြီးထွားမှု။">Prayer, worship, spiritual life, and spiritual growth.</span></li>
+          <li><strong data-en="Discipleship &amp; Christian Education" data-my="တပည့်တော်ပြုစုခြင်းနှင့် ခရစ်ယာန်ပညာရေး">Discipleship &amp; Christian Education</strong><span data-en="Bible teaching, Sunday School, Bible Study, and discipleship." data-my="ကျမ်းစာသွန်သင်ခြင်း၊ တနင်္ဂနွေကျမ်းစာသင်တန်း၊ ကျမ်းစာလေ့လာခြင်းနှင့် တပည့်တော်ပြုစုခြင်း။">Bible teaching, Sunday School, Bible Study, and discipleship.</span></li>
+          <li><strong data-en="Leadership Development" data-my="ခေါင်းဆောင်မှုဖွံ့ဖြိုးတိုးတက်ရေး">Leadership Development</strong><span data-en="Developing leaders and ministry workers." data-my="ခေါင်းဆောင်များနှင့် အမှုတော်ဆောင်များကို ပြုစုပျိုးထောင်ခြင်း။">Developing leaders and ministry workers.</span></li>
+          <li><strong data-en="Evangelism &amp; Community Care" data-my="ဧဝံဂေလိနှင့် လူမှုအသိုင်းအဝိုင်း စောင့်ရှောက်မှု">Evangelism &amp; Community Care</strong><span data-en="Evangelism, mission, community relations, and practical care." data-my="ဧဝံဂေလိဟောပြောခြင်း၊ သာသနာပြုခြင်း၊ လူမှုအသိုင်းအဝိုင်းနှင့် ဆက်ဆံရေးနှင့် လက်တွေ့စောင့်ရှောက်မှု။">Evangelism, mission, community relations, and practical care.</span></li>
+          <li><strong data-en="Administration &amp; Ministry Support" data-my="စီမံခန့်ခွဲမှုနှင့် အမှုတော်ပံ့ပိုးရေး">Administration &amp; Ministry Support</strong><span data-en="Administration, schedules, ministry coordination, and communication/media support." data-my="စီမံခန့်ခွဲမှု၊ အချိန်ဇယားများ၊ အမှုတော်ညှိနှိုင်းရေးနှင့် ဆက်သွယ်ရေး/မီဒီယာ ပံ့ပိုးမှု။">Administration, schedules, ministry coordination, and communication/media support.</span></li>
+        </ol>
+        <p class="note" data-en="These are functional ministry areas, not a requirement to appoint five separate leaders immediately. One person may serve in more than one area according to current needs." data-my="ဤအရာများသည် လုပ်ငန်းဆောင်တာအလိုက် အမှုတော်နယ်ပယ်များဖြစ်ပြီး သီးခြားခေါင်းဆောင်ငါးဦးကို ချက်ချင်းခန့်အပ်ရန် လိုအပ်ချက်မဟုတ်ပါ။ လက်ရှိလိုအပ်ချက်အရ လူတစ်ဦးသည် နယ်ပယ်တစ်ခုထက်ပို၍ အမှုတော်ဆောင်နိုင်ပါသည်။">These are functional ministry areas, not a requirement to appoint five separate leaders immediately. One person may serve in more than one area according to current needs.</p>
+      </article>
+      <article class="card" style="margin-top:16px">
+        <h3 data-en="1.7.3 Accountability and Responsibility Guidelines" data-my="၁.၇.၃ တာဝန်ခံမှုနှင့် တာဝန်ယူမှု လမ်းညွှန်ချက်များ">1.7.3 Accountability and Responsibility Guidelines</h3>
+        <ol>
+          <li><strong data-en="Clear Responsibility" data-my="ရှင်းလင်းသော တာဝန်ယူမှု">Clear Responsibility</strong> — <span data-en="Each person understands and carries out assigned responsibilities." data-my="လူတိုင်းသည် မိမိအားပေးအပ်ထားသော တာဝန်များကို နားလည်ပြီး ဆောင်ရွက်သည်။">Each person understands and carries out assigned responsibilities.</span></li>
+          <li><strong data-en="Mutual Cooperation" data-my="အပြန်အလှန် ပူးပေါင်းဆောင်ရွက်မှု">Mutual Cooperation</strong> — <span data-en="Ministry teams support and cooperate with one another." data-my="အမှုတော်အဖွဲ့များသည် အချင်းချင်း ပံ့ပိုးကူညီပြီး ပူးပေါင်းဆောင်ရွက်သည်။">Ministry teams support and cooperate with one another.</span></li>
+          <li><strong data-en="Accountability" data-my="တာဝန်ခံမှု">Accountability</strong> — <span data-en="People take responsibility and communicate difficulties and needs to the Pastor." data-my="လူတိုင်းသည် တာဝန်ယူပြီး အခက်အခဲများနှင့် လိုအပ်ချက်များကို သင်းအုပ်ဆရာထံ အသိပေးဆက်သွယ်သည်။">People take responsibility and communicate difficulties and needs to the Pastor.</span></li>
+        </ol>
+        <p class="note" data-en="The Pastor currently reviews and adjusts the system as actual ministry needs emerge." data-my="လက်တွေ့အမှုတော်လိုအပ်ချက်များ ပေါ်ပေါက်လာသည်နှင့်အမျှ သင်းအုပ်ဆရာသည် လက်ရှိစနစ်ကို ပြန်လည်သုံးသပ်ပြီး ပြင်ဆင်ညှိနှိုင်းပါသည်။">The Pastor currently reviews and adjusts the system as actual ministry needs emerge.</p>
+      </article>
+    </section>
+
+    <section class="section">
+      <h2 data-en="1.8 Implementation Philosophy" data-my="၁.၈ အကောင်အထည်ဖော်ရေး ခံယူချက်">1.8 Implementation Philosophy</h2>
+      <ol class="value-list">
+        <li><strong data-en="Start Small" data-my="သေးငယ်စွာ စတင်ပါ">Start Small</strong><span data-en="Begin with what the church can realistically implement." data-my="အသင်းတော်က လက်တွေ့အကောင်အထည်ဖော်နိုင်သည့်အရာများဖြင့် စတင်ပါ။">Begin with what the church can realistically implement.</span></li>
+        <li><strong data-en="Keep It Simple" data-my="ရိုးရှင်းစွာ ထားပါ">Keep It Simple</strong><span data-en="Avoid unnecessary complexity and excessive administration." data-my="မလိုအပ်သော ရှုပ်ထွေးမှုနှင့် အလွန်အကျွံ စီမံခန့်ခွဲမှုကို ရှောင်ကြဉ်ပါ။">Avoid unnecessary complexity and excessive administration.</span></li>
+        <li><strong data-en="Focus on Action" data-my="လက်တွေ့လုပ်ဆောင်မှုကို အာရုံစိုက်ပါ">Focus on Action</strong><span data-en="Prioritize practical ministry implementation over lengthy paperwork." data-my="စာရွက်စာတမ်းများစွာထက် လက်တွေ့အမှုတော်အကောင်အထည်ဖော်မှုကို ဦးစားပေးပါ။">Prioritize practical ministry implementation over lengthy paperwork.</span></li>
+        <li><strong data-en="Review and Improve" data-my="ပြန်လည်သုံးသပ်၍ တိုးတက်စေပါ">Review and Improve</strong><span data-en="Learn and improve through actual ministry experience." data-my="လက်တွေ့အမှုတော်အတွေ့အကြုံမှ သင်ယူပြီး တိုးတက်အောင် ပြုလုပ်ပါ။">Learn and improve through actual ministry experience.</span></li>
+        <li><strong data-en="Adjust as Needed" data-my="လိုအပ်သလို ပြင်ဆင်ညှိနှိုင်းပါ">Adjust as Needed</strong><span data-en="Add, revise, reduce, or remove elements as genuine needs emerge." data-my="အမှန်တကယ်လိုအပ်ချက်များ ပေါ်ပေါက်လာသည့်အခါ ထည့်သွင်းခြင်း၊ ပြင်ဆင်ခြင်း၊ လျှော့ချခြင်း သို့မဟုတ် ဖယ်ရှားခြင်း ပြုလုပ်ပါ။">Add, revise, reduce, or remove elements as genuine needs emerge.</span></li>
+      </ol>
+      <p class="note"><strong data-en="Commitment" data-my="ကတိပြုချက်">Commitment</strong><br><span data-en="Prioritize faithful implementation over excessive planning. Maintain a small structure, a clear purpose, practical action, and faithfulness to God's calling." data-my="အစီအစဉ်များကို အလွန်အကျွံရေးဆွဲခြင်းထက် သစ္စာရှိစွာ အကောင်အထည်ဖော်ခြင်းကို ဦးစားပေးပါ။ ဖွဲ့စည်းပုံကို ရိုးရှင်းစွာထားပြီး ရည်ရွယ်ချက်ရှင်းလင်းမှု၊ လက်တွေ့လုပ်ဆောင်မှုနှင့် ဘုရားသခင်၏ ခေါ်တော်မူခြင်းအပေါ် သစ္စာရှိမှုကို ထိန်းသိမ်းပါ။">Prioritize faithful implementation over excessive planning. Maintain a small structure, a clear purpose, practical action, and faithfulness to God's calling.</span></p>
+    </section>
+
+    <section class="section" aria-labelledby="roadmap-heading">
+      <h2 id="roadmap-heading" data-en="Upcoming Steps" data-my="ဆက်လက်ဆောင်ရွက်မည့် အဆင့်များ">Upcoming Steps</h2>
+      <ol class="roadmap">
+        <li data-en="Step 2 — Strategic Goals" data-my="အဆင့် ၂ — မဟာဗျူဟာမြောက် ရည်မှန်းချက်များ">Step 2 — Strategic Goals</li>
+        <li data-en="Step 3 — Ministry Action Plans" data-my="အဆင့် ၃ — အမှုတော် လုပ်ငန်းအစီအစဉ်များ">Step 3 — Ministry Action Plans</li>
+        <li data-en="Step 4 — Quarterly Ministry Focus" data-my="အဆင့် ၄ — သုံးလပတ် အမှုတော်ဦးစားပေးချက်များ">Step 4 — Quarterly Ministry Focus</li>
+        <li data-en="Step 5 — Annual Ministry Calendar &amp; Schedule" data-my="အဆင့် ၅ — နှစ်ပတ်လုံး အမှုတော်ပြက္ခဒိန်နှင့် အချိန်ဇယား">Step 5 — Annual Ministry Calendar &amp; Schedule</li>
+        <li data-en="Step 6 — Ministry Resources &amp; Budget" data-my="အဆင့် ၆ — အမှုတော်အရင်းအမြစ်များနှင့် ဘတ်ဂျက်">Step 6 — Ministry Resources &amp; Budget</li>
+        <li data-en="Step 7 — Monitoring, Evaluation &amp; Review" data-my="အဆင့် ၇ — စောင့်ကြည့်ခြင်း၊ အကဲဖြတ်ခြင်းနှင့် ပြန်လည်သုံးသပ်ခြင်း">Step 7 — Monitoring, Evaluation &amp; Review</li>
+      </ol>
+    </section>
+  </main>
+  <footer class="footer"><p>New Thing Makers Ministry · 2027</p></footer>
+  <script>
+    (() => {
+      const englishButton = document.getElementById("englishBtn");
+      const myanmarButton = document.getElementById("myanmarBtn");
+      const setLanguage = (language) => {
+        document.documentElement.lang = language;
+        document.querySelectorAll("[data-en][data-my]").forEach((element) => {
+          element.textContent = element.dataset[language];
+        });
+        englishButton.setAttribute("aria-pressed", String(language === "en"));
+        myanmarButton.setAttribute("aria-pressed", String(language === "my"));
+      };
+      englishButton.addEventListener("click", () => setLanguage("en"));
+      myanmarButton.addEventListener("click", () => setLanguage("my"));
+    })();
+  </script>
+</body>
+</html>
