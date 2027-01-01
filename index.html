@@ -14,11 +14,11 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Noto
 button,input{font:inherit}
 a{color:inherit}
 button{cursor:pointer}
-.site-hero{position:relative;isolation:isolate;overflow:hidden;text-align:center;color:#fff;background:linear-gradient(180deg,rgba(15,43,37,.42),rgba(15,43,37,.88)),url("sunrise.jpg") center 48%/cover no-repeat;min-height:680px;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:100px 18px 58px;border-bottom:4px solid var(--gold)}
-.site-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(130deg,rgba(23,60,53,.35),rgba(16,44,39,.28));z-index:-1}
+.site-hero{position:relative;isolation:isolate;overflow:hidden;text-align:center;color:#fff;background:linear-gradient(180deg,rgba(2,10,28,.34),rgba(2,10,28,.56)),url("hero-earth.svg") center 58%/cover no-repeat;min-height:680px;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:100px 18px 58px;border-bottom:4px solid var(--gold)}
+.site-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,8,24,.24),rgba(2,8,24,.34));z-index:-1}
 .brand{font-family:Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;font-size:clamp(1.25rem,3.6vw,2.2rem);font-weight:700;line-height:1.35;text-wrap:balance}
 .brand-my{font-size:clamp(1.15rem,3vw,1.7rem);margin:10px 0 0}
-.hero-line{font-size:clamp(1.15rem,2.7vw,1.7rem);font-weight:bold;margin:22px 0 0}
+.hero-line{font-size:clamp(1.15rem,2.7vw,1.7rem);font-weight:bold;margin:22px 0 0}.hero-year{font-family:Arial,sans-serif;font-size:clamp(1.15rem,2.8vw,1.8rem);font-weight:800;letter-spacing:.07em;margin:18px 0 0;color:#ffe3a0;text-shadow:0 2px 12px #00142c}.language-switcher{display:flex;justify-content:center;gap:12px;padding:14px 16px;background:#071a34;border-bottom:3px solid var(--gold)}.language-switcher .lang-button{color:#fff;border-color:rgba(255,255,255,.65)}
 .hero-subline{margin:5px auto 0;max-width:760px;color:#f1f3ec}
 .hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:10px 20px;text-decoration:none;border:1px solid transparent;font-weight:bold;transition:transform .15s,background .15s}
@@ -114,8 +114,6 @@ details.year>summary{cursor:pointer;padding:12px 16px;background:#f1f4f0;color:v
     <a href="#support" data-page="support" data-en="Donate" data-my="ထောက်ပံ့ရန်"></a>
     <a href="#contact" data-page="contact" data-en="Contact" data-my="ဆက်သွယ်ရန်"></a>
   </div>
-  <button class="lang-button" id="englishBtn" aria-pressed="true">English</button>
-  <button class="lang-button" id="myanmarBtn" aria-pressed="false">မြန်မာ</button>
 </nav>
 
   <div class="brand">
@@ -124,10 +122,13 @@ details.year>summary{cursor:pointer;padding:12px 16px;background:#f1f4f0;color:v
   <p class="brand-my" data-en="The Ministry of the God Who Makes All Things New" data-my="အသစ်သောအရာများကို ဖန်တီးတော်မူသော ဘုရားသခင်၏ အမှုတော်"></p>
   <p class="hero-line" data-en="God at Work Through Us" data-my="အမှုတော်သစ် ဖော်ဆောင်သူများ"></p>
   <p class="hero-subline" data-en="Making Disciples, Expanding His Kingdom" data-my="တပည့်တော်များကို ပြုစုပျိုးထောင်ခြင်း၊ ကိုယ်တော်၏နိုင်ငံတော်ကို ချဲ့ထွင်ခြင်း"></p>
+  <p class="hero-year" data-en="2027 – YEAR OF DIVINE MANIFESTATION" data-my="၂၀၂၇ – ဘုရားသခင်၏ ထင်ရှားပေါ်လွင်ခြင်းနှစ်"></p>
   <div class="hero-actions"><a class="btn btn-gold" href="#about" data-page="about" data-en="Explore Our Ministry" data-my="ကျွန်ုပ်တို့၏အမှုတော်ကို လေ့လာရန်"></a><a class="btn btn-light" href="#devotional" data-page="devotional" data-en="Read Devotionals" data-my="နေ့စဉ်ဝေငှချက်များ ဖတ်ရန်"></a></div>
 </header>
-
-
+<div class="language-switcher" aria-label="Language selection">
+  <button class="lang-button" id="englishBtn" aria-pressed="true">English</button>
+  <button class="lang-button" id="myanmarBtn" aria-pressed="false">မြန်မာ</button>
+</div>
 
 <main>
 
