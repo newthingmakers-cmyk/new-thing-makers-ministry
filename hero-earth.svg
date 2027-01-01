@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1100" role="img" aria-label="Blue planet Earth beneath golden and white rays in a deep universe">
+<defs>
+ <radialGradient id="space"><stop stop-color="#174a78"/><stop offset=".52" stop-color="#061a3a"/><stop offset="1" stop-color="#020817"/></radialGradient>
+ <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff9dc" stop-opacity=".96"/><stop offset=".45" stop-color="#ffd36c" stop-opacity=".38"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <radialGradient id="earth" cx="50%" cy="8%" r="85%"><stop stop-color="#b8f1ff"/><stop offset=".14" stop-color="#287fc4"/><stop offset=".48" stop-color="#07539a"/><stop offset=".78" stop-color="#06336b"/><stop offset="1" stop-color="#02152e"/></radialGradient>
+ <linearGradient id="land" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b8c99c"/><stop offset=".45" stop-color="#548c67"/><stop offset="1" stop-color="#1d5d54"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#fff8d7" stop-opacity=".95"/><stop offset=".3" stop-color="#ffe5a1" stop-opacity=".5"/><stop offset="1" stop-color="#ffe5a1" stop-opacity="0"/></radialGradient>
+ <clipPath id="planet"><ellipse cx="900" cy="1030" rx="1050" ry="490"/></clipPath>
+</defs>
+<rect width="1800" height="1100" fill="url(#space)"/>
+<g fill="#d8edff" opacity=".8">
+<circle cx="92" cy="118" r="2"/><circle cx="230" cy="280" r="1.8"/><circle cx="390" cy="90" r="2"/><circle cx="530" cy="230" r="1.4"/><circle cx="700" cy="120" r="1.7"/><circle cx="1050" cy="95" r="2"/><circle cx="1220" cy="230" r="1.5"/><circle cx="1430" cy="110" r="2"/><circle cx="1650" cy="255" r="1.7"/><circle cx="1740" cy="90" r="1.5"/><circle cx="120" cy="480" r="1.4"/><circle cx="320" cy="390" r="1.6"/><circle cx="1480" cy="420" r="1.5"/><circle cx="1680" cy="520" r="1.8"/>
+</g>
+<g opacity=".9">
+<path d="M900 0 L530 790 L700 760 L900 80 L1080 780 L1260 800 Z" fill="url(#ray)"/>
+<path d="M900 0 L180 820 L380 780 L900 70 L1420 790 L1620 830 Z" fill="url(#ray)" opacity=".5"/>
+<path d="M900 0 L760 770 L850 760 L900 30 L970 760 L1060 780 Z" fill="url(#ray)"/>
+</g>
+<ellipse cx="900" cy="610" rx="600" ry="330" fill="url(#glow)" opacity=".28"/>
+<ellipse cx="900" cy="1030" rx="1060" ry="500" fill="#48c5ff" opacity=".42"/>
+<ellipse cx="900" cy="1040" rx="1050" ry="490" fill="url(#earth)" stroke="#9eeaff" stroke-width="12"/>
+<g clip-path="url(#planet)" fill="url(#land)" stroke="#a8c79a" stroke-opacity=".28" stroke-width="4">
+<path d="M270 790l70-85 90-22 55-60 85 20 42 52 80 12 45 70-30 50-95 10-30 65-70 24-65 100-95-10-38-70-82-30z"/>
+<path d="M690 700l80-50 95 22 55 65 75-10 62 55-15 58-90 22-30 85-65 28-45-62-90-25-55-85z"/>
+<path d="M1070 680l70-75 115-18 80 38 72-10 65 65-45 58-90 2-45 65-90 12-65-45-75-12z"/>
+<path d="M1280 850l70-28 82 20 48 65-40 70-100-10-65-55z"/>
+<path d="M520 980l90-38 88 18 45 55-60 45-100-8z"/>
+</g>
+<path d="M-120 840 Q900 380 1920 840" fill="none" stroke="#e4fbff" stroke-opacity=".55" stroke-width="8"/>
+<path d="M-80 900 Q900 450 1880 900" fill="none" stroke="#3db9ff" stroke-opacity=".45" stroke-width="5"/>
+</svg>
